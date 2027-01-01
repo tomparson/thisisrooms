@@ -112,7 +112,7 @@ Copy the closest existing post and edit it. The `<head>`, header row, newsletter
 - Commit to the session's branch. Push to `main` when Tom asks; he often asks for content updates to go straight to main.
 - Run `npm run build:feed` and commit `feed.xml` with the post, then check the new item reads well (title, description, cover, links). The Action would otherwise rebuild it after the push.
 - The post's `description` goes in the feed and in Brevo's email, so it must describe the release, not the site.
-- Brevo only picks up a post that was live at least an hour before its scheduled run, so publish in good time. It sends each item (by `<guid>`) once, so a re-test needs a fresh guid. The RSS campaign creates its campaign daily at 16:00 (UK time); check its schedule in Brevo before relying on that.
+- Brevo only picks up a post that was live at least an hour before its scheduled run, so publish in good time. It sends each item (by `<guid>`) once, so a re-test needs a fresh guid. The RSS campaign creates its campaign daily at 12:30 (UK time), so a post must be live by 11:30 to go out that day; check its schedule in Brevo before relying on that.
 - Bump `?v=N` only if `css/site.css` or `js/site.js` changed.
 
 ## Testing locally
